@@ -49,11 +49,14 @@ The interface was translated from a Figma design, using CSS to recreate:
 ## Project Structure
 
 ```text
-invoice/
-├── index.html
+Import-Invoice/
+├── invoice.html
+├── uploading.html
+├── ready.html
+├── Failed.html
+├── unsupported.html
 ├── invoice.css
 └── README.md
-```
 
 ## Getting Started
 
